@@ -166,6 +166,10 @@ UTIL_PACKAGES=(
     network-manager-applet
     blueman
     pavucontrol
+    libnotify
+    xdg-utils
+    cava
+    polkit-gnome
 )
 
 # Fonts
