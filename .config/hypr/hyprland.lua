@@ -20,6 +20,8 @@ menu = "rofi -show drun"
 
 ------------------------------------------------------------
 -- AUTOSTART
+-- Note: On CachyOS, many of these may already be handled
+-- by system services. They are safe to call regardless.
 ------------------------------------------------------------
 hl.on("hyprland.start", function()
     hl.exec_cmd("nm-applet")
@@ -28,7 +30,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("swaync")
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
     hl.exec_cmd("hypridle")
-    -- Wallpaper: use waypaper --restore (supports swww/hyprpaper/linux-wallpaperengine)
+    -- Wallpaper: waypaper --restore handles swww/hyprpaper/linux-wallpaperengine
     hl.exec_cmd("waypaper --restore")
 end)
 
